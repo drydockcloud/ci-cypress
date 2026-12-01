@@ -1,4 +1,4 @@
-FROM cypress/included:16.2.1
+FROM cypress/included:16.4.0
 
 # Drydock environment setup
 LABEL exposed.command.single=cypress
